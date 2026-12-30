@@ -1,0 +1,10 @@
+{
+  "description": "aiven jsonnet library",
+  "groups": "aiven.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/aiven/aiven-operator",
+    "assets": "deployment.yaml",
+    "versionLimit": 4
+  }
+}
